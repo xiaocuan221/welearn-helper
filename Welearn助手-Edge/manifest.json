@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Welearn助手",
+  "version": "2.12.3",
+  "description": "WE Learn 章节目录、平台用时、定时切换小节与连续答题",
+  "author": "小川",
+  "homepage_url": "https://github.com/xiaocuan221",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://welearn.sflep.com/student/course_info.aspx*",
+        "*://welearn.sflep.com/Student/course_info.aspx*",
+        "*://welearn.sflep.com/Student/StudyCourse.aspx*",
+        "*://welearn.sflep.com/student/StudyCourse.aspx*",
+        "*://welearn.sflep.com/student/studyCourse.aspx*",
+        "*://welearn.sflep.com/student/Studycourse.aspx*",
+        "*://welearn.sflep.com/student/studycourse.aspx*",
+        "*://welearn.sflep.com/course/trycourse.aspx*",
+        "*://welearn.sflep.com/course/Trycourse.aspx*",
+        "*://welearn.sflep.com/course/TryCourse.aspx*",
+        "*://welearn.sflep.com/*/TryCourse.aspx*"
+      ],
+      "css": [
+        "panel.css"
+      ],
+      "js": [
+        "welearn.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://centercourseware.sflep.com/*"
+      ],
+      "js": [
+        "welearn.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
