@@ -1,22 +1,27 @@
 # Welearn 助手
 
-Welearn 助手是面向 WE Learn 的 Microsoft Edge 扩展。安装后，课程页会显示助手面板，可查看章节目录和平台用时，使用定时切节和连续答题功能。
+Welearn 助手是面向 WE Learn 的独立 Microsoft Edge 扩展，无需安装脚本猫。在课程页打开助手面板，即可查看章节和学习用时，使用定时切节或连续答题。
 
-## 安装
+**[下载 Edge 安装包 · v2.12.3](https://github.com/xiaocuan221/welearn-helper/releases/download/v2.12.3/Welearn-Helper-Edge-2.12.3.zip)** · [查看最新 Release](https://github.com/xiaocuan221/welearn-helper/releases/latest)
 
-1. 从仓库的 **Releases** 下载 `Welearn助手-Edge-2.12.3.zip` 并解压。
-2. 在 Edge 打开 `edge://extensions`，开启「开发人员模式」。
-3. 点击「加载解压缩的扩展」，选择含有 `manifest.json` 的文件夹。
-4. 打开或刷新 WE Learn 课程页。若之前通过脚本猫安装过 Welearn 助手，请先停用旧脚本。
+## 插件功能
 
-从本仓库下载源码时，可以直接加载 `Welearn助手-Edge` 文件夹。
+| 功能 | 用法 |
+| --- | --- |
+| 章节与学习用时 | 展开章节，查看每个小节的平台用时。切换小节时自动同步。 |
+| 定时挂机 | 选中要计时的小节，设置每节时长和随机浮动。两项都支持秒或分钟，可按平台累计用时跳过已达标的小节。 |
+| 连续答题 | 单独控制自动提交与答题后翻页，自动跳过录音题。提交按钮暂时不可用时会等待，超时后提示手动处理。 |
+| 防卡死与恢复 | 可设置识别超时、翻页超时和重试次数。遇到连续异常时暂停，可查看运行日志，也可启用刷新后断点续跑。 |
+| 面板外观 | 磨砂玻璃面板支持浅色、深色、跟随系统和多种主题色。 |
 
-## 使用
+## 在 Edge 中安装
 
-- **章节与用时**　在「定时挂机」设置中展开章节、选择小节并查看平台用时。切换小节时自动同步。
-- **定时挂机**　按设置的时间切换小节。计时单位可选秒或分钟，也可按平台累计用时设置跳过阈值。
-- **连续答题**　可独立控制自动提交与答题后翻页。遇到提交按钮暂时不可用的情况，会等待并提示处理。
-- **外观**　面板支持浅色、深色和跟随系统，可切换主题色。作者为[小川](https://github.com/xiaocuan221)。
+1. 下载上方的 Edge 安装包 ZIP 并解压。
+2. 在 Edge 地址栏输入 `edge://extensions`，开启「开发人员模式」。
+3. 点击「加载解压缩的扩展」，选择解压后包含 `manifest.json` 的文件夹。
+4. 如果脚本猫中还有旧版 Welearn 助手，先停用旧脚本。打开或刷新 WE Learn 课程页，即可看到助手面板。
+
+从仓库下载源码时，也可以在第 3 步直接选择 `Welearn助手-Edge` 文件夹。[Microsoft Edge 官方安装说明](https://learn.microsoft.com/zh-cn/microsoft-edge/extensions/getting-started/extension-sideloading)
 
 ## 从源码构建
 
@@ -27,3 +32,5 @@ python build_edge_extension.py
 ```
 
 构建会更新扩展目录，并按源码版本生成 `Welearn助手-Edge-<版本>.zip`。这个 ZIP 可作为 GitHub Release 的安装附件。
+
+作者 [小川](https://github.com/xiaocuan221)
