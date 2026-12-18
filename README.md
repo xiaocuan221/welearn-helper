@@ -1,6 +1,6 @@
 # Welearn 助手
 
-Welearn 助手是面向 WE Learn 的独立 Microsoft Edge 扩展，无需安装脚本猫。在课程页打开助手面板，即可查看章节和学习用时，使用定时切节或连续答题。
+Welearn 助手是面向 WE Learn 的独立 Microsoft Edge 扩展。在课程页打开助手面板，即可查看章节和学习用时，使用定时切节或连续答题。
 
 **[下载 Edge 安装包 · v2.12.3](https://github.com/xiaocuan221/welearn-helper/releases/download/v2.12.3/Welearn-Helper-Edge-2.12.3.zip)** · [查看最新 Release](https://github.com/xiaocuan221/welearn-helper/releases/latest)
 
@@ -27,7 +27,7 @@ Welearn 助手是面向 WE Learn 的独立 Microsoft Edge 扩展，无需安装�
 1. 下载上方的 Edge 安装包 ZIP 并解压。
 2. 在 Edge 地址栏输入 `edge://extensions`，开启「开发人员模式」。
 3. 点击「加载解压缩的扩展」，选择解压后包含 `manifest.json` 的文件夹。
-4. 如果脚本猫中还有旧版 Welearn 助手，先停用旧脚本。打开或刷新 WE Learn 课程页，即可看到助手面板。
+4. 打开或刷新 WE Learn 课程页，即可看到助手面板。
 
 从仓库下载源码时，也可以在第 3 步直接选择 `Welearn助手-Edge` 文件夹。[Microsoft Edge 官方安装说明](https://learn.microsoft.com/zh-cn/microsoft-edge/extensions/getting-started/extension-sideloading)
 
