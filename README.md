@@ -14,6 +14,14 @@ Welearn 助手是面向 WE Learn 的独立 Microsoft Edge 扩展，无需安装�
 | 防卡死与恢复 | 可设置识别超时、翻页超时和重试次数。遇到连续异常时暂停，可查看运行日志，也可启用刷新后断点续跑。 |
 | 面板外观 | 磨砂玻璃面板支持浅色、深色、跟随系统和多种主题色。 |
 
+## 界面截图
+
+截图来自 v2.12.3 的 Edge 扩展，章节名称和用时使用示例数据。点击图片可查看原图。
+
+| 主面板 | 定时挂机设置 | 章节用时 |
+| :---: | :---: | :---: |
+| <a href="docs/screenshots/main-panel.png"><img src="docs/screenshots/main-panel.png" width="230" alt="Welearn 助手主面板，显示答题选项和定时挂机入口"></a> | <a href="docs/screenshots/timer-settings.png"><img src="docs/screenshots/timer-settings.png" width="230" alt="每节计时 3 分钟、随机浮动 20 秒、平台用时达到 5 分钟时跳过"></a> | <a href="docs/screenshots/chapter-durations.png"><img src="docs/screenshots/chapter-durations.png" width="230" alt="展开的章节目录，列出章节总用时、小节用时和达标跳过标记"></a> |
+
 ## 在 Edge 中安装
 
 1. 下载上方的 Edge 安装包 ZIP 并解压。
